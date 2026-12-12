@@ -18,9 +18,9 @@
 
 ---
 
-<img align="right" alt="offer" width="240px" src="https://cdn.jsdelivr.net/gh/Jackyu-1999/CDN-Static@main/offer.jpg" />
-
 ## 📖 About Me
+
+<img align="right" alt="offer" width="210px" src="https://cdn.jsdelivr.net/gh/Jackyu-1999/CDN-Static@main/offer.jpg" />
 
 - 🌐 Personal site & portfolio: **[f1nnian.site](https://f1nnian.site/)**
 - 🤖 Building **AI Agent & RAG** apps with Python, FastAPI, LangChain, and TypeScript
@@ -79,8 +79,8 @@ open_to:
 
 ## 📊 GitHub Metrics
 
-<!-- Generated locally via .github/workflows/metrics.yml (uncomment after the first workflow run generates github-metrics.svg) -->
-<!-- ![GitHub Metrics](./github-metrics.svg) -->
+<!-- Generated locally via .github/workflows/metrics.yml -->
+![GitHub Metrics](./github-metrics.svg)
 
 ## 🔔 Recent GitHub Activity
 
