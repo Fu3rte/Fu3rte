@@ -86,4 +86,6 @@ open_to:
 
 <!-- Automatically updated by .github/workflows/activity.yml -->
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#8](https://github.com/i-han9/PureTune/pull/8) in [i-han9/PureTune](https://github.com/i-han9/PureTune)
+2. ❗ Opened issue [#4](https://github.com/havenicec/google-qr-sms-helper/issues/4) in [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper)
 <!--END_SECTION:activity-->
