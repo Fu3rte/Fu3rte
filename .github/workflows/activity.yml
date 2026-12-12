@@ -1,0 +1,25 @@
+# Updates the <!--START_SECTION:activity--> block in README.md with Fu3rte's latest public GitHub events.
+# Uses the built-in GITHUB_TOKEN (no extra secret needed).
+
+name: Update Recent Activity
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-activity:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          GH_USERNAME: Fu3rte
+          COMMIT_MSG: "chore: update recent GitHub activity [skip ci]"
+          MAX_LINES: 5
